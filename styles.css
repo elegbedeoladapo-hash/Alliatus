@@ -1,0 +1,1330 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav{
+    /* border: 2px solid;
+    padding-block: 1rem; */
+    top: 0;
+    position: fixed;
+    background-color: #FFF;
+    z-index: 1;
+    width: 100%;
+    padding-block: 1rem;
+}
+
+.genLayout{
+    max-width: 950px;
+    margin: auto;
+}
+
+.innerNav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.innerNav > h1{
+    font-family: "Playfair Display", serif;
+    text-transform: lowercase;
+    font-size: 2rem;
+}
+
+#toggle,
+.hamb{
+    display: none;
+}
+
+.navItems{
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.navitems > a{
+    text-decoration: none;
+    font-size: 13px;
+    color: #000;
+    font-family: "Work Sans", sans-serif;
+}
+
+.navitems > button{
+    padding: 0.4rem 1rem;
+    border-radius: 7px;
+    border: 1px solid grey;
+    text-transform: capitalize;
+    font-size: 11px;
+}
+
+/* navbar responsive Code */
+@media (min-width: 260px) and (max-width: 500px){
+    .hamb{
+        display: block;
+        font-size: 2rem;
+    }
+
+    .innerNav{
+        width: calc(100% - 30px);
+    }
+
+    .navRight{
+        display: none;
+        /* background-color: brown;
+        width: 70%;
+        right: 1rem;
+        top: 3.5rem;
+        opacity: .9;
+        padding: 1rem 1.2rem;
+        position: absolute; */
+    }
+}
+
+/* styling for banner */
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 3.5rem;
+    background-color: #ffdd81;
+    border-radius: 25px;
+    margin-top: 7rem;
+    color: #303030;
+}
+
+.bannerContent{
+    flex: 1;
+}
+
+.bannerContent > h1{
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+    width: 400px;
+    font-weight: 400;
+}
+
+.bannerContent > h1 > span{
+    font-weight: 800;
+    text-transform: capitalize;
+    font-style: italic;
+
+}
+
+.bannerContent > p{
+    width: 300px;
+    margin-block: 1rem;
+    font-size: 12px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.btnGroup{
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.btnGroup > button{
+    padding: 0.5rem 1rem;
+    border-radius: 7px;
+    text-transform: capitalize;
+    font-family: "Work Sans", sans-serif;
+    font-size: 12px;
+}
+
+.btnGroup > button:first-child{
+    background-color: #303030;
+    border: none;
+    color: #fff;
+}
+
+.btnGroup > button:last-child{
+    background-color: transparent;
+    border: 1px solid #303030;
+    color: #303030;
+}
+
+.bannerContent > h5{
+    margin-bottom: 1rem;
+    font-size: 12px;
+    font-family: "Work Sans", sans-serif;
+
+}
+
+.bannerContent > h6{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.bannerImg{
+    width: 40%;
+    height: 70vh;
+}
+.bannerImg > img{
+    width: 100%;
+}
+
+/* Responsive code for banner */
+@media (min-width: 260px) and (max-width: 500px) {
+    .banner {
+        width: calc(100% - 30px);
+        flex-direction: column;
+        padding: 2rem;
+    }
+
+    .bannerContent{
+        width: 100%;
+    }
+
+    .bannerContent > h1{
+        font-size: 2rem;
+        width: 320px;
+    }
+
+    .bannerImg{
+        width: 100%;
+        height: 50vh;
+    }
+}
+
+.stats{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+
+}
+
+.statwrapper{
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 0.9rem 1.2rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background-color: #fff;
+}
+
+.statitems{
+    flex: 1;
+
+}
+
+.statitems > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #303030;
+  margin-bottom: 0.4rem;
+}
+
+.statitems > p{
+    font-family: "Work Sans", sans-serif; 
+    font-size: 11px;
+    color: #555;
+    line-height: 1.5;
+
+}
+
+/* stats responsive code */
+@media(min-width: 260px) and (max-width: 500px){
+    .genLayout{
+        padding-inline: 15px;
+    }
+
+    .statwrapper{
+        width: calc(100% - 30px);
+        padding: 1.5rem;
+        margin-inline: auto;
+    }
+    
+    .stats{
+        flex-wrap: wrap;
+        gap: 1.2rem;
+     }
+
+     .statitems{
+        flex: 0 0 45%;
+    }
+}
+
+.nottypical{
+    padding-block: 4rem;
+}
+
+.notTopicalTop{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.sectionlabel{
+    font-family: "Work Sans", sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #888;
+    margin-bottom: 1rem;
+}
+
+.notTopicalTop > h2{
+    font-family: "Playfair Display", serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #303030;
+    /* padding-block: 1rem; */
+
+}
+
+.notTopicalTop > h2 > span{
+    font-style: italic;
+    font-weight: 800;
+}
+
+.nottypicalbottom{
+    display: flex;
+    align-items: flex-start;
+    gap: 3rem;
+}
+
+.nottypicalimg{
+    width: 45%;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.nottypicalimg > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.nottypicalcontent{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.nottypicalintro{
+  font-family: "Work Sans", sans-serif;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.nottypicalitem{
+    background-color: #f7f7f7;
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+}
+
+.nottypicalitemlabel{
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5;
+  color: #888;
+  margin-bottom: 0.6rem;
+}
+
+.nottypicalitem > p:last-child{
+ font-family: "Work Sans", sans-serif;
+ font-size: 13px;
+ line-height: 1.6;
+ color: #444; 
+}
+.nottypicalitem > p:first-child{
+ font-family: "Work Sans", sans-serif;
+ font-size: 13px;
+ line-height: 1.6;
+ color: #444; 
+}
+
+.nottypicalitemtext{
+     font-family: "Work Sans", sans-serif;
+     font-size: 13px;
+     line-height: 1.6;
+     color: #303030
+}
+
+/* typical responsive code */
+@media (min-width: 260px) and (max-width: 500px){
+    .notTopicalTop > h2 {
+        font-size: 2rem;
+    }
+
+    .nottypicalbottom{
+        flex-direction: column;
+    }
+
+    .nottypicalimg{
+        width: 100%;
+    }
+}
+
+.howitworks{
+    padding-block: 5rem;
+}
+
+.howitworkstop{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+}
+
+.howitworkheading > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #303030;
+  margin-top: 0.5rem;
+}
+
+.howitworkheading > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+
+}
+
+.howitworksdecor{
+   display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+   gap: 0.5rem; 
+}
+
+.howitworksdecor > img:first-child{
+  width: 180px;
+}
+
+.howitworksdecor > img:last-child{
+    width: 100px;
+    
+}
+/* .howitworksdecor > img{
+    width: 20rem;
+} */
+
+.howitworkbottom{
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.howitworkleft{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 35%;
+    flex-shrink: 0;
+}
+
+.howitworksright{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+}
+
+.howitworksimg{
+    border-radius: 16px;
+    overflow: hidden;
+    
+}
+
+.howitworksimg > img{
+    width: 100%;
+    /* height: 100%; */
+    object-fit: cover;
+    display: block;
+}
+
+
+.stepcard{
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    padding: 1.5rem;
+    background-color: #fff;
+}
+
+.stepcardyellow{
+    background-color: #ffdd81;
+    border: none;
+}
+
+.stepcardplain{
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+}
+
+.stepcardoutlined{
+    border: 1.5px solid #c0c0c0;
+}
+
+.stepcardheader{
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.stepnum{
+ font-family: "Playfair Display", serif;
+ font-size: 2rem;
+ font-weight: 700;
+ font-style: italic;
+ columns: #303030;
+ line-height: 1;
+}
+
+.steptag{
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #888;
+}
+
+.stepdesc{
+   font-family: "Work Sans", sans-serif;
+   font-size: 13px;
+   line-height: 1.6;
+   color: #444; 
+}
+
+.steprow{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.steprow >  .stepcard{
+    flex: 1;
+}
+
+.stepblackstar{
+    width: 40px;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.whatisincluded{
+    padding: 1.2rem 1.5rem;
+    background-color: #f7f7f7;
+    border-radius: 12px;
+}
+
+.whatisincludedlabel{
+   font-family: "Work Sans", sans-serif;
+   font-size: 10px;
+   text-transform: uppercase;
+   letter-spacing: 1.5px;
+   color: #888;
+   margin-bottom: 0.5rem;
+}
+
+.whatisincludedtext{
+  font-family: "Work Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #444; 
+}
+
+/* Made for people like you */
+
+.madeforyou{
+    padding-block: 5rem;
+}
+
+.madeforyoutop{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.madeforyoutop > h2{
+   font-family: "Playfair Display", serif;
+   font-size: 2.5rem;
+   font-weight: 400;
+   line-height: 1.3;
+   color: #303030;
+}
+
+.madeforyoutop > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+.madeforyoucards{
+    display: flex;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.madeforyoucard{
+    flex: 1;
+    border-radius: 20px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.madeforyoucardyellow{
+    background-color: #ffdd81;
+}
+
+.madeforyououtlined{
+    border: 1px solid #d0d0d0;
+    background-color: #fff;
+}
+
+.madeforyoucardtitle{
+   font-family: "Playfair Display", serif;
+   font-size: 1.3rem;
+   font-weight: 400;
+   color: #303030;
+   line-height: 1.4;
+
+}
+
+.madeforyoucardtitle > span{
+   font-style: italic;
+   font-weight: 700;
+
+}
+
+.madeforyoucard > h3{
+  font-family: "Playfair Display", serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #303030;
+
+}
+
+.madeforyoucard > h3 > span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+.pillgroup{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.pill{
+    display: inline-block;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+    font-family: "Work Sans", sans-serif;
+    font-size: 12px;
+    color: #303030;
+    line-height: 1.5;
+}
+
+/* .Madeforyououtlined .pill{
+    background-color: #f7f7f7;
+} */
+
+.pillonyellow{
+    background-color: #fff;
+}
+
+.pillonwhite{
+    background-color: #f2f2f2;
+}
+
+.madeforyouimg{
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.madeforyouimg > img{
+   width: 100%;
+   display: block;
+}
+
+.madeforyouimgright{
+    max-height: 300px;
+    
+}
+
+
+.madeforyouimgright > img{
+    width: 100%;
+    height: 200px;
+    /* object-fit: contain; */
+    background-color: #f7f7f7;
+}
+/* Testimonials */
+.testimonial{
+    padding-block: 5rem;
+    /* display: flex;
+    gap: 4rem;
+    align-items: flex-start; */
+}
+
+.testimonialinner{
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.testimonialleft{
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.testimonialleft > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #303030;
+  margin-top: 0.5rem;
+}
+
+.testimonialleft > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+/* .testimonialsgrid{
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+} */
+
+.testimonialright{
+    flex: 1;
+}
+
+.testimonialrow{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+}
+
+.testimonialrowbutton{
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 1.2rem;
+}
+
+.testimonialcard{
+    border: 1px solid #e0e0e0;
+    border-radius: 16px;
+    padding: 1.5rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 160px;
+}
+
+.testimonialquote{
+   font-family: "Work Sans", sans-serif;
+   font-size: 13px;
+   line-height: 1.7;
+   color: #303030;
+   margin-bottom: 1.2;
+   font-style: normal;
+}
+
+.testimonialauthor{
+   font-family: "Work Sans", sans-serif;
+   font-size: 12px;
+   color: #888;
+   font-style: italic;
+   border-top: 1px solid #f0f0f0;
+   padding-top: 0.8rem;
+}
+
+/* Meet your facilitators */
+.facilitators{
+    padding-block: 5rem;
+    width: 100%;
+    height: 100%;
+
+}
+
+.facilitatorstop{
+    text-align: center;
+    margin-bottom: 3rem;
+
+}
+
+.facilitatorstop > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #303030;
+}
+
+.facilitatorstop > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+.facilitatorsgrid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.facilitatorscard{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.facilitatorimg{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+    background-color: #f0f0f0;
+}
+
+.facilicitatorimg > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.facilitatorinfo{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.facilitatorname{
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #303030;
+  margin: 0;
+}
+
+.facilitatorrole{
+    font-family: "Work Sans", sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.facilitatorbio{
+  font-family: "Work Sans", sans-serif;
+  font-size: 10px;
+  line-height: 1.65;
+  color: #888;
+  margin-top: 0.4rem;
+  margin-bottom: 0.4rem;
+
+}
+
+.facilitatorlinkedin{
+    font-size: 1.5rem;
+    color: #303030;
+    text-decoration: none;
+    margin-top: 0.3rem;
+    display: inline-block;
+
+}
+
+.facilitatorlinkedin::hover{
+    color: #0077b5;
+}
+
+/* Pricing */
+.pricing{
+    padding-block: 5rem;
+}
+
+.pricingtop{
+    text-align: center;
+    margin-bottom: 3rem;
+
+}
+
+.pricingtop > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #303030;
+  text-transform: capitalize;
+}
+
+.pricingtop > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+}
+
+.pricingcards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.pricingcard{
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+    padding: 2rem;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pricingcardfeatured{
+    background-color: #ffdd81;
+    border: none;
+    padding: 2.5rem 2rem;
+}
+
+.planname{
+ font-family: "Playfair Display", serif;
+ font-size: 1.4rem;
+ font-weight: 500;
+ color: #303030;
+ margin: 0;
+}
+
+.pricingtopcard{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+.plantagline{
+    font-family: "Work Sans", sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin: 0;
+
+}
+
+.planprice{
+    font-family: "Work Sans", sans-serif;
+    font-size: 1rem;
+    color: #303030;
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 0.2rem;
+}
+
+.planprice > span{
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.planfeatures{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid rgba(0,0,0,0,08);
+}
+
+.planfeatures > li{
+    font-family: "Work Sans", sans-serif;
+    font-size: 13px;
+    color: #444;
+    padding-left: 1rem;
+    position: relative;
+    line-height: 1.5;
+
+}
+
+.planfeatures > li::before{
+    content: ".";
+    position: absolute;
+    left: 0;
+    color: #303030;
+
+}
+
+.planbtn{
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    border: 1.5px solid #303030;
+    font-family: "Work Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #303030;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: opacity 0.2s;
+}
+
+.planbtn:hover{
+    opacity: 0.85;
+}
+
+.planbtnoutlined{
+    background-color: transparent;
+    border: 1.5px solid #303030;
+}
+
+.planbtndark{
+    background-color: #303030;
+    color: #fff;
+    border: none;
+}
+
+/* FAQ */
+.faq{
+    padding-block: 5rem;
+
+}
+
+.faqtop{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+}
+
+.faqheading > h2{
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #303030;
+  margin-top: 0.5rem;
+
+}
+
+.faqheading > h2 > span{
+    font-style: italic;
+    font-weight: 700;
+    font-family: "Playfair Display", serif;
+
+}
+
+.faqdecor{
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.faqdecor > img{
+   width: 300px; 
+   display: block;
+   object-fit: contain;
+  
+}
+
+.faqgrid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+
+.faqitem{
+border: 1px solid #d8d8d8;
+border-radius: 14px;
+padding: 1.2rem 1.5rem;
+background-color: #fff;
+cursor: pointer;
+}
+
+.faqitem:hover{
+    border-color: #aaa;
+}
+
+.faqitemopen{
+    background-color: #ffdd81;
+    border: none;
+    grid-column: 1 / -1;
+}
+
+.faqquestion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faqquestion > p{
+    font-family: "Work Sans", sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #303030;
+    font-weight: 700;
+}
+
+.faqicon{
+    font-size: 1.2rem;
+    color: #303030;
+    font-weight: 300;
+    flex-shrink: 0;
+    margin-left: 1rem;
+}
+
+.faqanswer{
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.faqanswer > p{
+   font-family: "Work Sans", sans-serif;
+   font-size: 13px;
+   line-height: 1.7;
+   color: #444;
+}
+
+/* FOOTER */
+.footer{
+    background-color: #1e1e1e;
+    padding: 3rem 1rem;
+    margin-top: 5rem;
+    border-radius: 24px;
+    margin-bottom: 2rem;
+}
+
+.footerinner{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.footerleft{
+    display: flex;
+    flex-direction: column;
+    gap: 1.8em;
+    flex: 1;
+}
+
+.footerlogo{
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #fff;
+  text-transform: lowercase;
+  margin: 0;
+}
+
+.footerlinks{
+    display: flex;
+    gap: 4rem;
+}
+
+.footerlinkcol{
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.footerlinkcol > a{
+    font-family: "Work Sans", sans-serif;
+    font-size: 13px;
+    color: #bbbbbb;
+    text-decoration: none;
+
+}
+
+.footerlinkcol > a:hover{
+  color: #fff;
+
+}
+
+.footersocials{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.footersocials > a{
+    color: #ffdd81;
+    font-size: 1.3rem;
+    text-decoration: none;
+     transition: opacity 0.2s;
+}
+
+.footerSocials > a:hover {
+    opacity: 0.75;
+}
+
+.footercopyright{
+   font-family: "Work Sans", sans-serif;
+   font-size: 11px;
+   color: #666666;
+   line-height: 1.7;
+   margin: 0;
+}
+
+.footercta{
+    background-color: #ffdd81;
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 320px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footerctaheading{
+    font-family: "Playfair Display", serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: #303030;
+    margin: 0;
+    line-height: 1.2
+}
+
+.footerctaheading > span{
+       font-style: italic;
+    font-weight: 700;
+
+}
+
+
+.footerCtaText {
+    font-family: "Work Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #303030;
+    margin: 0;
+}
+
+.footerCtaSubtext {
+    font-family: "Work Sans", sans-serif;
+    font-size: 12px;
+    color: #555;
+    font-style: italic;
+    margin: 0;
+}
+
+.footerCtaBottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+}
+
+.footerCtaBtn {
+    padding: 0.75rem 1.5rem;
+    background-color: #303030;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.footerCtaBtn:hover {
+    opacity: 0.85;
+}
+
+.footerStars {
+    position: relative;
+    width: 70px;
+    height: 70px;
+}
+
+.footerStarBig {
+    width: 70px;
+    height: 70px;
+    display: block;
+}
+
+.footerStarSmall {
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+
+
+
+/* ============================================
+   MOBILE: 260px — 500px
+============================================ */
+@media (min-width: 260px) and (max-width: 500px) {
+
+    /* Global: stop content touching screen edges */
+    .genLayout { padding-inline: 15px; }
+
+    /* How It Works */
+    .howitworks { flex-direction: column; gap: 1.5rem; }
+    .howitworksdecor { width: 100%; flex-direction: row; justify-content: flex-end; }
+    .howitworksdecor> img:first-child { width: 100px; }
+    .howitworksdecor > img:last-child { width: 60px; }
+    .howitworkbottom { flex-direction: column; }
+    .howitworkleft { width: 100%; }
+    .howitworkheading > h2 { font-size: 1.8rem; }
+    .steprow { flex-direction: column; }
+
+    /* Made For You */
+    .madeforyoutop > h2 { font-size: 2rem; }
+    .madeforyoucards { flex-direction: column; }
+
+    /* Testimonials */
+    .testimonialinner { flex-direction: column; }
+    .testimonialleft { width: 100%; }
+    .testimonialrow { grid-template-columns: 1fr; }
+    .testimonialrowbutton  { grid-template-columns: 1fr; }
+
+    /* Facilitators */
+    .facilitatorsgrid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+    .facilitatorname { font-size: 0.95rem; }
+    .facilitatorbio { font-size: 11px; }
+
+    /* Pricing */
+    .pricingcards { grid-template-columns: 1fr; }
+
+    /* FAQ */
+    .faqtop { flex-direction: column; gap: 1rem; }
+    .faqdecor { width: 150px; }
+    .faqgrid { grid-template-columns: 1fr; }
+    .faqitemopen { grid-column: 1; }
+    .faqheading > h2 { font-size: 2rem; }
+
+    /* Footer */
+    .footer { border-radius: 14px; margin-top: 3rem; }
+    .footerinner { flex-direction: column; gap: 2rem; }
+    .footercta { width: 100%; box-sizing: border-box; }
+    .footerlinks { gap: 2rem; }
+    .footerctaheading { font-size: 1.5rem; }
+}
+
+
+    
+
+
+
+
+
